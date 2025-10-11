@@ -10,26 +10,31 @@ import Cards from './Cards';
 import Header from './Header';
 import Footer from './Footer';
 import Nvbar from './Nvbar';
-import Home from './Home';
+import Home from './Components/Home';
+import Menu from './Components/Menu';
 function App() {
 
   return (
     <>
-    <BrowserRouter>
       <div>
-        
-        <Routes>
-          <Route path="/Home" element={<Home/>}/>
-        </Routes>
         <Nvbar/>
-        <Header/>
-        <Cards heading="Coffee" img={coffeeimg1}  />
-        <Cards heading="Coffee" img={coffeeimg2}  />
-        <Cards heading="Coffee" img={coffeeimg3}  />
-        <Footer/>
+        <Routes>
+        {/* Default route - shows main page with all components */}
+        <Route path="/" element={
+          <>
+            <Header />
+            <Cards heading="Coffee" img={coffeeimg1} />
+            <Cards heading="Coffee" img={coffeeimg2} />
+            <Cards heading="Coffee" img={coffeeimg3} />
+            <Footer />
+          </>
+        } />
         
+        {/* Separate pages - shows only that component */}
+        <Route path="/home" element={<Home />} />
+        <Route path="/menu" element={<Menu />} />
+      </Routes>
       </div>
-      </BrowserRouter>
     </>
   )
 }

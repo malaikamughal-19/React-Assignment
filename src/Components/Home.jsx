@@ -4,11 +4,11 @@ const Home = () => {
   return (
     <>
       <div>
-        {alert("Here is our homepage")}
-        Home page...
+        <p>here is my home page</p>
+        <h3>Here is my Brew coffee page</h3>
       </div>
     </>
-  )
+  );
 }
 
 export default Home

@@ -20,7 +20,7 @@ const Header = () => {
       repeat={Infinity}
     /></h3>
     <div className='absolute inset-0 p-110 '>
-        <button className='border-1 p-2 m-3 rounded bg-amber-900/10 font-semibold '  >Explore More</button>
+        <button className='border-1 p-2 m-3 rounded bg-amber-900/10 font-semibold ' >Explore More</button>
         <button className='border-1 p-2  rounded bg-amber-900/10 font-semibold '>About us</button>
     </div>    
         </div>
